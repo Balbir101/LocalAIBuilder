@@ -59,3 +59,4 @@ Gemma Model
 - Multiple AI agents
 - Better UI
 - Cross-platform installer
+# LocalAIBuilder
