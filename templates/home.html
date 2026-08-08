@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-md-7">
+
+<h1 class="display-3 fw-bold">
+
+Build Your Own
+
+<br>
+
+<span class="gradient-text">
+
+Private AI Assistant
+
+</span>
+
+</h1>
+
+<p class="lead mt-4">
+
+LocalAIBuilder lets you create AI assistants that run directly on your own computer.
+
+No cloud uploads. No sharing your private data.
+
+Your AI, your files, your control.
+
+</p>
+
+<div class="mt-5">
+
+<a href="{% url 'register' %}"
+
+class="btn btn-primary btn-lg me-3">
+
+🚀 Create Your AI
+
+</a>
+
+<a href="#how"
+
+class="btn btn-outline-dark btn-lg">
+
+How It Works
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-5">
+
+<div class="card p-5 text-center">
+
+<h1 style="font-size:80px;">
+
+🤖
+
+</h1>
+
+<h3>
+
+Your Personal AI
+
+</h3>
+
+<p class="text-muted">
+
+Runs locally using open-source AI models.
+
+</p>
+
+<div class="mt-3">
+
+<span class="badge bg-success">
+
+🔒 Private
+
+</span>
+
+<span class="badge bg-primary">
+
+⚡ Local
+
+</span>
+
+<span class="badge bg-dark">
+
+🧠 AI
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container mb-5">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">
+
+Why LocalAIBuilder?
+
+</h2>
+
+<p class="text-muted">
+
+A simple way to build private AI tools without giving your data to the cloud.
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card p-4 h-100">
+
+<h1>
+
+🔐
+
+</h1>
+
+<h3>
+
+Privacy First
+
+</h3>
+
+<p>
+
+Your documents and conversations stay on your machine.
+
+Perfect for personal notes, businesses, and sensitive information.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4 h-100">
+
+<h1>
+
+💻
+
+</h1>
+
+<h3>
+
+Runs Locally
+
+</h3>
+
+<p>
+
+Use local AI models powered by Ollama instead of relying only on online services.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4 h-100">
+
+<h1>
+
+⚙️
+
+</h1>
+
+<h3>
+
+Easy Setup
+
+</h3>
+
+<p>
+
+Create an AI assistant, choose a model, download the project, and start chatting.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="how" class="container mb-5">
+
+<div class="card p-5">
+
+<h2 class="text-center fw-bold mb-5">
+
+How It Works
+
+</h2>
+
+<div class="row text-center">
+
+<div class="col-md-3">
+
+<h1>
+
+1️⃣
+
+</h1>
+
+<h5>
+
+Create Project
+
+</h5>
+
+<p>
+
+Describe what your AI should do.
+
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h1>
+
+2️⃣
+
+</h1>
+
+<h5>
+
+Choose Model
+
+</h5>
+
+<p>
+
+Select your local AI model.
+
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h1>
+
+3️⃣
+
+</h1>
+
+<h5>
+
+Build AI
+
+</h5>
+
+<p>
+
+Generate your local AI project.
+
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h1>
+
+4️⃣
+
+</h1>
+
+<h5>
+
+Chat Privately
+
+</h5>
+
+<p>
+
+Use your AI assistant locally.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container mb-5">
+
+<div class="card p-5 text-center">
+
+<h2>
+
+Ready to build your own AI?
+
+</h2>
+
+<p class="text-muted">
+
+Create your first private assistant today.
+
+</p>
+
+<a href="{% url 'register' %}"
+
+class="btn btn-primary btn-lg">
+
+Get Started 🚀
+
+</a>
+
+</div>
+
+</section>
+
+{% endblock %}

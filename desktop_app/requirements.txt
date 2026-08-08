@@ -1,0 +1,4 @@
+PySide6
+ollama
+requests
+python-dotenv

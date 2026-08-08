@@ -1,0 +1,155 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+<div class="row justify-content-center">
+
+<div class="col-md-7">
+
+<div class="card p-5">
+
+<div class="text-center mb-5">
+
+<h1 class="fw-bold">
+
+🚀 Create Your AI Assistant
+
+</h1>
+
+<p class="text-muted">
+
+Build a private AI that runs on your computer.
+
+</p>
+
+</div>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<div class="mb-4">
+
+<label class="form-label">
+
+AI Name
+
+</label>
+
+<input
+
+type="text"
+
+name="name"
+
+class="form-control"
+
+placeholder="Example: Dental Assistant"
+
+required>
+
+</div>
+
+<div class="mb-4">
+
+<label class="form-label">
+
+Description
+
+</label>
+
+<textarea
+
+name="description"
+
+class="form-control"
+
+rows="4"
+
+placeholder="What should your AI help you with?">
+
+</textarea>
+
+</div>
+
+<div class="mb-4">
+
+<label class="form-label">
+
+Choose AI Model
+
+</label>
+
+<select
+
+name="model"
+
+class="form-control">
+
+<option value="gemma:2b">
+
+Gemma 2B (Fast)
+
+</option>
+
+<option value="gemma:latest">
+
+Gemma Latest
+
+</option>
+
+</select>
+
+</div>
+
+<div class="card bg-light p-4 mb-4">
+
+<h5>
+
+🤖 Your AI will:
+
+</h5>
+
+<ul class="mb-0">
+
+<li>
+
+Run locally on your computer
+
+</li>
+
+<li>
+
+Keep your data private
+
+</li>
+
+<li>
+
+Work without cloud uploads
+
+</li>
+
+</ul>
+
+</div>
+
+<button class="btn btn-primary btn-lg w-100">
+
+Create AI Project
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

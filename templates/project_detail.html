@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+<div class="row justify-content-center">
+
+<div class="col-md-8">
+
+<div class="card p-5">
+
+<div class="text-center">
+
+<h1 class="fw-bold">
+
+🤖 {{ project.name }}
+
+</h1>
+
+<p class="text-muted">
+
+{{ project.description }}
+
+</p>
+
+</div>
+
+<hr class="my-4">
+
+<div class="row text-center">
+
+<div class="col-md-4">
+
+<h5>
+
+AI Model
+
+</h5>
+
+<span class="badge bg-dark">
+
+{{ project.model }}
+
+</span>
+
+</div>
+
+<div class="col-md-4">
+
+<h5>
+
+Status
+
+</h5>
+
+{% if project.status == "created" %}
+
+<span class="badge bg-success">
+
+🟢 Ready
+
+</span>
+
+{% elif project.status == "creating" %}
+
+<span class="badge bg-warning text-dark">
+
+⚙ Creating
+
+</span>
+
+{% else %}
+
+<span class="badge bg-secondary">
+
+{{ project.status }}
+
+</span>
+
+{% endif %}
+
+</div>
+
+<div class="col-md-4">
+
+<h5>
+
+Created
+
+</h5>
+
+<p>
+
+{{ project.created_at|date:"M d, Y" }}
+
+</p>
+
+</div>
+
+</div>
+
+<hr class="my-4">
+
+<div class="card bg-light p-4">
+
+<h4>
+
+🚀 Build Your Local AI
+
+</h4>
+
+<p>
+
+Generate your AI configuration file and run it inside the LocalAIBuilder desktop app.
+
+</p>
+
+<form method="POST"
+action="{% url 'build_ai' project.id %}">
+
+{% csrf_token %}
+
+<button class="btn btn-primary w-100">
+
+Create Local AI
+
+</button>
+
+</form>
+
+</div>
+
+{% if project.config_file %}
+
+<div class="alert alert-success mt-4">
+
+✅ Your AI project file is ready.
+
+<br>
+
+File:
+
+<strong>
+
+{{ project.config_file.name }}
+
+</strong>
+
+</div>
+
+<a href="{% url 'download_ai' project.id %}"
+
+class="btn btn-success w-100">
+
+Download AI Project
+
+</a>
+
+{% endif %}
+
+<div class="mt-4">
+
+<a href="{% url 'edit_project' project.id %}"
+
+class="btn btn-outline-primary">
+
+Edit AI
+
+</a>
+
+<a href="{% url 'delete_project' project.id %}"
+
+class="btn btn-outline-danger">
+
+Delete
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
